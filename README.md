@@ -7,7 +7,7 @@ A Power BI dashboard analyzing a 1,200-order sales dataset (Jan 2023 – Jun 202
 "Q1 2023 – Q2 2025 Sales Performance Dashboard: Operational Risk Outweighs Revenue Stability"
 
 ## Key Insight
-Revenue is stable (₦1.26M total, ₦1,054 average order value) and evenly distributed across products and payment methods. However, only 19.25% of orders are successfully delivered. 41% end in cancellation or return. Revenue generation is not the problem; order fulfillment is.
+Revenue is stable ($1.26M total, $1,054 average order value) and evenly distributed across products and payment methods. However, only 19.25% of orders are successfully delivered. 41% end in cancellation or return. Revenue generation is not the problem; order fulfillment is.
 
 ## Tools Used
 - Power BI Desktop (data modeling, DAX, visualization)
